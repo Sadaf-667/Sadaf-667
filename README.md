@@ -1,84 +1,20 @@
-# Hi, I'm Sadaf
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Sadaf Jamali
+=====================================================================================================================================
 
-## About Me
+Aspiring DevOps Engineer
+------------------------
 
-I am a **6th-semester undergraduate student** interested in **Artificial Intelligence, DevOps, Cloud Computing, Automation, and Software Engineering**.
+Computer Science undergraduate with an interest in understanding how systems work and solving practical problems. I enjoy exploring new technologies and building projects, particularly in Python and networking.
 
-I enjoy learning by building practical projects and exploring how modern software can be developed, tested, secured, deployed, and monitored using automation and AI.
+* 🌍 I'm based in Karachi
+* ✉️ You can contact me at [sadafjamali1609@gmail.com](mailto:sadafjamali1609@gmail.com)
+* 🚀 I'm currently working on [Wanderly – MCP-Integrated AI Travel Planner](https://github.com/Sadaf-667/Wanderly-MCP-Integrated-AI-Travel-Planner)
+* 🧠 I'm exploring DevOps and cloud technologies
 
-## Current Focus
+<p align="left">
+<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="FastAPI" title="FastAPI" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a>
+</p>
 
-- Artificial Intelligence and AI-assisted development
-- DevOps and DevSecOps
-- Python development
-- Git and GitHub workflows
-- CI/CD automation
-- Docker and containerization
-- Kubernetes
-- Infrastructure as Code with Terraform
-- REST APIs and backend development
-- Monitoring and observability
-- AI and AIOps
+### Socials
 
-## Technologies I'm Learning
-
-### Programming
-- Python
-
-### Development
-- FastAPI
-- REST APIs
-- PostgreSQL / SQLite
-- Postman
-
-### DevOps & Infrastructure
-- Git
-- GitHub
-- GitHub Actions
-- Docker
-- Kubernetes
-- Minikube
-- Helm
-- Terraform
-
-### Monitoring & Security
-- Prometheus
-- Grafana
-- Loki
-- Container Security
-- DevSecOps Practices
-
-### AI
-- AI-assisted development
-- Prompt Engineering
-- AI-powered Automation
-- AIOps
-
-## Featured Project
-
-### SafeRelease
-
-**SafeRelease** is my AI-driven DevOps capstone project.
-
-It is a Python-based application designed to help development teams evaluate software releases before deployment by combining:
-
-- Release validation
-- Security checks
-- CI/CD information
-- AI-assisted analysis
-- Deployment monitoring
-- DevOps automation
-
-The project is being developed as part of my **AI-Driven DevOps Bootcamp** and demonstrates how software engineering, AI, DevOps, security, automation, and observability can work together in a practical application.
-
-## Learning Approach
-
-I focus on understanding the technologies I use rather than simply assembling tools.
-
-My goal is to build projects that solve meaningful problems while applying appropriate software engineering and DevOps practices.
-
-**Learn → Build → Automate → Secure → Deploy → Monitor → Improve**
-
-## GitHub
-
-This profile contains my university projects, learning work, experiments, and AI/DevOps projects as I continue developing my technical skills.
+<p align="left"> <a href="https://github.com/Sadaf-667" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/sadaf-jamali/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
