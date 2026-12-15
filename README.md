@@ -7,7 +7,6 @@ Aspiring DevOps Engineer
 Computer Science undergraduate with an interest in understanding how systems work and solving practical problems. I enjoy exploring new technologies and building projects, particularly in Python and networking.
 
 * 🌍 I'm based in Karachi
-* ✉️ You can contact me at [sadafjamali1609@gmail.com](mailto:sadafjamali1609@gmail.com)
 * 🚀 I'm currently working on [Wanderly – MCP-Integrated AI Travel Planner](https://github.com/Sadaf-667/Wanderly-MCP-Integrated-AI-Travel-Planner)
 * 🧠 I'm exploring DevOps and cloud technologies
 
